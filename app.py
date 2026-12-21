@@ -9,3 +9,6 @@ def status_message() -> str:
 if __name__ == "__main__":
     print(greet("Git Learner"))
     print(status_message())
+
+def get_version() -> str:
+    return "v1.0.0"
